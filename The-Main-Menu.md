@@ -19,13 +19,13 @@ This is the main control center of SuperJSON.
     * [KONST Colours](#konst-colours)
 4. [Culling](#culling)
 5. [Dithering](#dithering)
-6. Texture Slots
-    * Adding Textures
-    * Removing Textures
-7. Other Menus
-    * TEV Stages
-    * Indirect Stages
-8. The Progress Bar
+6. [Texture Slots](#texture-slots)
+    * [Adding Textures](#adding-textures)
+    * [Removing Textures](#removing-textures)
+7. [Other Menus](#other-menus)
+    * [TEV Stages](#tev-stages)
+    * [Indirect Stages](#indirect-stages)
+8. [The Progress Bar](#the-progress-bar)
 
 
 # File Management
@@ -96,3 +96,45 @@ Don't show the face at all
 
 
 # Dithering
+Dithering is the process of juxtaposing pixels of two colors to create the illusion that a third color is present - The most common means of reducing the color range of images down to the 256 (or fewer) colors. Checking the checkbox will turn on Dithering.
+> _Note: There are no settings for dithering other than turning it on and off. There should be a practical use for it if you're creative enough_
+
+
+# Texture Slots
+A material can have up to 8 textures. Textures are visually shown in SuperJSON as three states:
+* A grey X -> Empty Texture Slot
+* A red ?  -> Missing texture
+* The actual texture - > Occupied texture slot
+
+![Image of each state in action.](https://cdn.discordapp.com/attachments/417462094082867200/506148017724850176/unknown.png)
+
+> _Note: Textures are ordered as:_
+> * _1  2_
+> * _3  4_
+> * _5  6_
+> * _7  8_
+
+## Adding textures
+When you hover your mouse over an image, it will say either "Right click to delete" or "Click to add". if it doesn't say anything, then there are no actions you can do to that slot. Adding a texture is done by clicking the slot that says "Click to add"
+> _Note: There will only be one texture slot that ways "Click to add" unless you are already using all 8 texture slots_
+
+After clicking the empty texture slot, you'll be brought to the [Texture Settings] Menu via the [Texture Header Selection Panel].
+
+## Removing Textures
+Removing textures is as easy as right clicking a texture slot. If more then one texture slot use the same texture, the texture settings will not be removed.
+> _Note: When you delete a texture, there's no getting the TEV Stage back, so be careful!_
+
+
+# Other Menus
+There are a few other menus accessed through the Main Menu
+## TEV Stages
+TEV Stages are what gives the material it's looks. A new one is made for every new texture in the material, and is edited in the [TEV Stage Manager]
+## Indirect Stages
+Indirect Stages are significantly more advanced than TEV Stages and are not required for basic materials. These are edited in the [Indirect Settings]
+
+# The Progress Bar
+This progress bar is located on the bottom of the Main Menu. The colour changes depending on what is happening at the time.
+* Green  - The program is doing background work
+* Yellow - The program is waiting for something - Usually user input
+* Red    - There was an error with the background work
+* Blank  - There is nothing going on in the background
