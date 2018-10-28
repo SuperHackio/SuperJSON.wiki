@@ -18,7 +18,7 @@ This is the main control center of SuperJSON.
     * [TEV Colours](#tev-colours)
     * [KONST Colours](#konst-colours)
 4. [Culling](#culling)
-5. Dithering
+5. [Dithering](#dithering)
 6. Texture Slots
     * Adding Textures
     * Removing Textures
@@ -68,14 +68,17 @@ To link a material to your model, you must have a material of the same name on y
 # Colour Editing
 There are 4 types of colours: 2 Material Colours | 2 Ambient Colours | 4 TEV Colours | 4 KONST Colours. Each of these colours can affect your material in different ways, but first here is how to edit them.
 ## Material Colours
-Material colours.....
-## Ambient Colours
-Something
-## TEV Colours
-WriteMe
+The Material Colours have a HEX colour input and a Colour Picker GUI for you to choose from. The Colour Picker GUI is accessed with the button just right of the Material Colour Slot list.
+> _Note: You can use the [-] button to the left of the Colour Picker GUI button to delete the 2nd Material Colour. You can add it back with the [+] button on the right of the Colour Picker GUI button_
+# Ambient Colours
+The Ambient Colours have a HEX colour input and a Colour Picker GUI for you to choose from. The Colour Picker GUI is accessed with the button just right of the Ambient Colour Slot list.
+> _Note: You can use the [-] button to the left of the Colour Picker GUI button to delete the 2nd Ambient Colour. You can add it back with the [+] button on the right of the Colour Picker GUI button_
+# TEV Colours
+The TEV Colours have a HEX colour input and a Colour Picker GUI for you to choose from. The Colour Picker GUI is accessed with the button just right of the TEV Colour Slot list. The alpha can be changed with the number just right of the Colour Picker GUI button.
 > _Note: TEV Colour editing is very buggy at the moment_
 ## KONST Colours
-Send halp
+The KONST Colours have a HEX colour input and a Colour Picker GUI for you to choose from. The Colour Picker GUI is accessed with the button just right of the KONST Colour Slot list. The alpha can be changed with the number just right of the Colour Picker GUI button.
+
 
 
 # Culling
@@ -90,3 +93,6 @@ Show the Frontside of a face
 Don't show the face at all
 
 > __Tip__: If you are modeling in Blender, you can view your model as if it were using the BACK cull mode by pressing [N] and checking the "Backface Culling" option in the Shading area. [More Info](https://docs.blender.org/manual/en/latest/editors/3dview/properties/shading.html#shading-panel)
+
+
+# Dithering
