@@ -18,3 +18,19 @@ When you open SuperJSON only the OPEN button is clickable. When you click it, yo
 # Table of Contents
 1. [The Main Menu](https://github.com/SuperHackio/SuperJSON/wiki/The-Main-Menu)
 2. [The Export Menu](https://github.com/SuperHackio/SuperJSON/wiki/The-Export-Menu)
+
+
+
+
+
+# Wiki Formatting
+Every page has a "**Features List**" which acts as a table of contents for quick jumping around the page.
+> **Tip:** These are helpful little bits of info
+
+> _Note: These notes are things to keep in mind_
+
+> _**Warning! These are super important, so don't ignore them!**_
+
+> _**A word from Yoshi:** These are quotes from Yoshi2 (@RenolY2)_
+
+> _**InSYghts:** These are derived from what SY24 told me_
