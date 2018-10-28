@@ -16,4 +16,4 @@ When you open SuperJSON only the OPEN button is clickable. When you click it, yo
 > _Note: SuperBMD also dumps the texture settings which can also be edited by SuperJSON. If the TextureHeader.json is present, SuperJSON will automatically load if you you_
 
 # Table of Contents
-1. The Main Window
+1. [The Main Window](https://github.com/SuperHackio/SuperJSON/wiki/The-Main-Window)
