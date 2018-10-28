@@ -34,3 +34,5 @@ Every page has a "**Features List**" which acts as a table of contents for quick
 > _**A word from Yoshi:** These are quotes from Yoshi2 (@RenolY2)_
 
 > _**InSYghts:** These are derived from what SY24 told me_
+
+> _**Direct-ly to you:** These are interpreted from Official Nintendo documents_
