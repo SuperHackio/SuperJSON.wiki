@@ -11,7 +11,7 @@ This is the main control center of SuperJSON.
 2. [Material Listing](#material-listing)
     * [Material List](#material-list)
     * [Adding/Removing Materials](#addingremoving-materials)
-    * Renaming Materials
+    * [Renaming Materials](#renaming-materials)
 3. Colour Editing
     * Material Colours
     * Ambient Colours
@@ -38,9 +38,19 @@ Clicking this button will prompt you to save your Material.json (See [Saving](#s
 SuperJSON has a fairly easy material interface, but seeing as it's a thing, it needs some explanations for the ones who are not-as-educated yet. This section will cover all the features.
 ## Material List
 This is the leftmost box in the Main Menu. It lists every material you have loaded at any point in time. You can select a material simply by clicking it. When you click it, a few things happen, the more notable one is the 8 boxes on the right of the Main Menu. Those are the selected material's **Textures**. The next things that change, are the **Colours** located in the middle of the Main Menu.
-
+> _Note: It's been reported that material.json has more materials than fit on screen. Fear not, as when you have more than 20 materials, a scrollbar will appear automatically_
 
 ## Adding/Removing Materials
 Just above the Material List are two buttons: [+] & [-] The Add button & Remove Button.
 ### Adding a material
-Pressing the Add button will prompt the "Open Material.json" to appear, where you can select a different material.json. Once you select the new material.json..... to be continued
+Pressing the Add button will prompt the "Open Material.json" to appear, where you can select a different material.json. Once you select the new material.json, the new materials will get added after the materials that are already present.
+### Removing a material
+Pressing the Remove button will disable the Material List and delete the selected material. Once it has finished deleting, the Material List will re-enable itself.
+> _Note: A deleted material is gone forever, so be aware of which material you have selected when you press Remove_
+
+## Renaming Materials
+Just under the Material List is a text box that displays the selected material's name. Changing the text will change the material name.
+> _Note: Spaces are not allowed in material names, they will be replaced with underscores_
+### Linking these materials to your model
+To link a material to your model, you must have a material of the same name on your model. For example, if your model has a material called "Grass" the material name in SuperJSON should also be "Grass".
+> ___Warning! Having two materials with the same name could possibly have unintended side effects___
