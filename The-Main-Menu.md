@@ -89,4 +89,4 @@ Show the Frontside of a face
 ### Both
 Don't show the face at all
 
-> __Tip__: If you are modeling in Blender, you can view your model as if it were using the BACK cull mode by pressing [N] and checking the "Backface Culling" option in the Shading area
+> __Tip__: If you are modeling in Blender, you can view your model as if it were using the BACK cull mode by pressing [N] and checking the "Backface Culling" option in the Shading area. [More Info](https://docs.blender.org/manual/en/latest/editors/3dview/properties/shading.html#shading-panel)
