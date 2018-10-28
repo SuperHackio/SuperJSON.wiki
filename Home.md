@@ -13,7 +13,7 @@ To get a Material file, just drag the BMD/BDL onto SuperBMD.exe
 
 ## Starting SuperJSON
 When you open SuperJSON only the OPEN button is clickable. When you click it, you will be asked to navigate to the Material.json file that SuperBMD made. That will start your Material editing adventure....Assuming the Material.json isn't corrupt. (Thought there has not yet been a case of that.)
-> _Note: SuperBMD also dumps the texture settings which can also be edited by SuperJSON. If the TextureHeader.json is present, SuperJSON will automatically load if you you_
+> _Note: SuperBMD also dumps the texture settings which can also be edited by SuperJSON. If the TextureHeader.json is present, SuperJSON will automatically load it for you_
 
 # Table of Contents
 1. [The Main Menu](https://github.com/SuperHackio/SuperJSON/wiki/The-Main-Menu)
