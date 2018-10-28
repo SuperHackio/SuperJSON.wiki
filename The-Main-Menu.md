@@ -1,4 +1,3 @@
-# The Main Menu
 This is the main control center of SuperJSON.
 
 ![The Main Window with a material file loaded. It appears to be from Gusty Garden Galaxy](https://cdn.discordapp.com/attachments/417462094082867200/505913348316069889/unknown.png)
