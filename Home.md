@@ -1,2 +1,19 @@
 # Welcome to SuperJSON
-SuperJSON is a material editor for [SuperBMD](https://github.com/RenolY2/SuperBMD) Material/TextureHeader files (.json)
+[SuperJSON](https://github.com/SuperHackio/SuperJSON) is a material editor for [SuperBMD](https://github.com/RenolY2/SuperBMD) Material/TextureHeader files (.json)
+
+### Requirements for practical usage:
+* SuperBMD (Version 1.3.6 or higher)
+* 3D model you made
+* BMD/BDL of the model you want to get materials from
+* Windows (Or something to run the .EXE)
+
+## Getting the materials
+To get a Material file, just drag the BMD/BDL onto SuperBMD.exe
+> _Note: If SuperBMD fails to dump the model, then you're out of luck as far as I know_
+
+## Starting SuperJSON
+When you open SuperJSON only the OPEN button is clickable. When you click it, you will be asked to navigate to the Material.json file that SuperBMD made. That will start your Material editing adventure....Assuming the Material.json isn't corrupt. (Thought there has not yet been a case of that.)
+> _Note: SuperBMD also dumps the texture settings which can also be edited by SuperJSON. If the TextureHeader.json is present, SuperJSON will automatically load if you you_
+
+# Table of Contents
+1. The Main Window
