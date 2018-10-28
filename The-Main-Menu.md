@@ -12,11 +12,20 @@ This is the main control center of SuperJSON.
     * [Material List](#material-list)
     * [Adding/Removing Materials](#addingremoving-materials)
     * [Renaming Materials](#renaming-materials)
-3. Colour Editing
-    * Material Colours
-    * Ambient Colours
-    * TEV Colours
-    * KONST Colours
+3. [Colour Editing](#colour-editing)
+    * [Material Colours](#material-colours)
+    * [Ambient Colours](#ambient-colours)
+    * [TEV Colours](#tev-colours)
+    * [KONST Colours](#konst-colours)
+4. [Culling](#culling)
+5. Dithering
+6. Texture Slots
+    * Adding Textures
+    * Removing Textures
+7. Other Menus
+    * TEV Stages
+    * Indirect Stages
+8. The Progress Bar
 
 
 # File Management
@@ -54,3 +63,30 @@ Just under the Material List is a text box that displays the selected material's
 ### Linking these materials to your model
 To link a material to your model, you must have a material of the same name on your model. For example, if your model has a material called "Grass" the material name in SuperJSON should also be "Grass".
 > ___Warning! Having two materials with the same name could possibly have unintended side effects___
+
+
+# Colour Editing
+There are 4 types of colours: 2 Material Colours | 2 Ambient Colours | 4 TEV Colours | 4 KONST Colours. Each of these colours can affect your material in different ways, but first here is how to edit them.
+## Material Colours
+Material colours.....
+## Ambient Colours
+Something
+## TEV Colours
+WriteMe
+> _Note: TEV Colour editing is very buggy at the moment_
+## KONST Colours
+Send halp
+
+
+# Culling
+There are 4 different culling modes: None | Front | Back | Both
+### None
+Show both sides of a face
+### Front
+Show the Backside of a face
+### Back
+Show the Frontside of a face
+### Both
+Don't show the face at all
+
+> __Tip__: If you are modeling in Blender, you can view your model as if it were using the BACK cull mode by pressing [N] and checking the "Backface Culling" option in the Shading area
