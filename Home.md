@@ -18,6 +18,7 @@ When you open SuperJSON only the OPEN button is clickable. When you click it, yo
 # Table of Contents
 1. [The Main Menu](https://github.com/SuperHackio/SuperJSON/wiki/The-Main-Menu)
 2. [The Export Menu](https://github.com/SuperHackio/SuperJSON/wiki/The-Export-Menu)
+3. [The Texture Settings Menu](https://github.com/SuperHackio/SuperJSON/wiki/The-Texture-Settings-Menu)
 
 
 
