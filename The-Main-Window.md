@@ -4,7 +4,7 @@ This is the main control center of SuperJSON.
 ![The Main Window with a material file loaded. It appears to be from Gusty Garden Galaxy](https://cdn.discordapp.com/attachments/417462094082867200/505913348316069889/unknown.png)
 
 ## Features List
-1. File Management
+1. [File Management](#file-management)
     * Open
     * Save
     * Export
