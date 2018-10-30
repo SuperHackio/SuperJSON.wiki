@@ -58,7 +58,7 @@ This setting is located just under the Output. There are 3 different Tri-Strippi
 > * _The default option in SuperJSON is No Tri-Stripping [DoNotTriStrip]_
 ## Texture Headers
 Texture Headers are also editable by SuperJSON via [The Texture Settings Menu]. The option to disable using them is located to the right of the Tri-Stripping option.
-> _Note: Texture Header usage is **Disabled automatically** if you do not have the correct SuperBMD Version (1.3.6+)_
+> _Note: Texture Header usage is **Disabled automatically** if you do not have the correct SuperBMD Version (1.4.0.0+)_
 ## Normal Recalculation
 A normal is a vector in 3D-space that is perpendicular to two other vectors (determined by two edges of a face). This option will enable/disable the attempted fixing of these Normals and is located just above the Disable Texture Header setting.
 > _**A word from Yoshi:** This is only relevant for using materials that add shading to the model and has no effect on whether a face is considered to be front or back-facing for culling purposes." [~SuperBMD ReadMe](https://github.com/RenolY2/SuperBMD/blob/master/README.md#full-usage)_
@@ -69,7 +69,7 @@ Two options are available: [Z axis up] & [Y Axis up].
 > * _The default option in SuperJSON is [Z axis up]_
 ## BDL Export
 This option is in the Top right corner of the Export Menu and allows you to export a BDL (Binary Display List) instead of a BMD (Binary Model Data).
-> _Note: BDL Export is **Disabled automatically** if you do not have the correct SuperBMD Version (1.3.6+)_
+> _Note: BDL Export is **Disabled automatically** if you do not have the correct SuperBMD Version (1.4.0.0+)_
 
 
 # Exporting
