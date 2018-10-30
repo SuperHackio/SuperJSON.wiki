@@ -62,6 +62,32 @@ There are four Colour Inputs simply labeled with Letters: A | B | C | D<br>Super
     * Use 0
 
 > _Note: Using Zero means the Input has nothing in it_
+### Colour Operator
+The Colour Operator (`ColourOP` in SuperJSON) has plenty of options to choose from. Here is what they mean:
+* Add
+    * ?
+* Sub
+    * Subtract ?
+* Comp
+    * ?
+* Comp
+    * ?
+* Comp
+    * ?
+* Comp
+    * ?
+* Comp
+    * ?
+* Comp
+    * ?
+* Comp
+    * ?
+* Comp
+    * ?
+* Comp
+    * ?
+* Comp
+    * ?
 ## Alpha Settings
 ### Alpha Inputs
 There are four Alpha Inputs simply labeled with Letters: A | B | C | D<br>SuperJSON calls these: Alpha In A | Alpha In B | Alpha In C | Alpha In D<br>These four Inputs have the same options available to use.
