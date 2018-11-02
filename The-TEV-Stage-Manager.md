@@ -84,10 +84,7 @@ The Colour Operator (`ColourOP` in SuperJSON) has plenty of options to choose fr
     * Compare the **RED, GREEN & BLUE** channels in Colour In A & Colour In B _individually_ to see if A > B
 * Comp_RGB8_EQ
     * Compare the **RED, GREEN & BLUE** channels in Colour In A & Colour In B _individually_ to see if A = B
-* Comp_A8_GT
-    * Compare the **ALPHA** channels in Colour In A & Colour In B to see if A > B
-* Comp_A8_EQ
-    * Compare the **ALPHA** channels in Colour In A & Colour In B to see if A > B
+> _Note: If you choose one of the compare options, the ColourBias & ColourScale have to be a certain value, SuperJSON will take care of this for you automatically_
 ## Alpha Settings
 ### Alpha Inputs
 There are four Alpha Inputs simply labeled with Letters: A | B | C | D<br>SuperJSON calls these: Alpha In A | Alpha In B | Alpha In C | Alpha In D<br>These four Inputs have the same options available to use.
@@ -118,28 +115,13 @@ There are four Alpha Inputs simply labeled with Letters: A | B | C | D<br>SuperJ
 
 > _Note: Using Zero means the Input has nothing in it - if all inputs are set to Zero, the image will appear black in-game_
 ### Alpha Operator
-The Alpha Operator (`AlphaOP` in SuperJSON) has plenty of options to choose from. Here is what they mean:
+The Alpha Operator (`AlphaOP` in SuperJSON) has only a couple of options to choose from. Here is what they mean:
 * Add
     * Alpha In d + (Alpha In a + (Alpha In b * Alpha In c))
 * Sub
     * Alpha In d - (Alpha In a + (Alpha In b * Alpha In c))
-* Comp_R8_GT
-    * Compare the **RED** channels in Alpha In A & Alpha In B to see if A > B
-* Comp_R8_EQ
-    * Compare the **RED** channels in Alpha In A & Alpha In B to see if A = B
-* Comp_GR16_GT
-    * Compare the **GREEN & RED** channels in Alpha In A & Alpha In B to see if A > B
-* Comp_GR16_EQ
-    * Compare the **GREEN & RED** channels in Alpha In A & Alpha In B to see if A = B
-* Comp_BGR24_GT
-    * Compare the **BLUE, GREEN & RED** channels in Alpha In A & Alpha In B to see if A > B
-* Comp_BGR24_EQ
-    * Compare the **BLUE, GREEN & RED** channels in Alpha In A & Alpha In B to see if A = B
-* Comp_RGB8_GT
-    * Compare the **RED, GREEN & BLUE** channels in Alpha In A & Alpha In B _individually_ to see if A > B
-* Comp_RGB8_EQ
-    * Compare the **RED, GREEN & BLUE** channels in Alpha In A & Alpha In B _individually_ to see if A = B
 * Comp_A8_GT
     * Compare the **ALPHA** channels in Alpha In A & Alpha In B to see if A > B
 * Comp_A8_EQ
-    * Compare the **ALPHA** channels in Alpha In A & Alpha In B to see if A > B
+    * Compare the **ALPHA** channels in Alpha In A & Alpha In B to see if A = B
+> _Note: If you choose one of the compare options, the AlphaBias & AlphaScale have to be a certain value, SuperJSON will take care of this for you automatically_
