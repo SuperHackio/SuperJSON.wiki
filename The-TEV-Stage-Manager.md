@@ -104,7 +104,15 @@ This value will multiply the entire result before moving on to the next TEV Stag
 * Divide_2
     * Divide the result by 0.5 (Cut result in half)
 ### Colour Register ID
------------------
+This is the channel the result is put into. There are 3 total and can be accessed using `C[0-2]` OR `ColorPrev` Input options.
+* TevPrev
+    * The Final output channel (`ColorPrev`)
+* TevReg0
+    * The First output channel (`C0`)
+* TevReg1
+    * The Second output channel (`C1`)
+* TevReg2
+    * The Third output channel (`C2`)
 ### Colour Clamp
 Clamps the output to a value between 0 and 255
 ## Alpha Settings
@@ -166,6 +174,14 @@ This value will multiply the entire result before moving on to the next TEV Stag
 * Divide_2
     * Divide the result by 0.5 (Cut result in half)
 ### Alpha Register ID
------------------
+This is the channel the result is put into. There are 3 total and can be accessed using `A[0-2]` OR `AlphaPrev` Input options.
+* TevPrev
+    * The Final output channel (`AlphaPrev`)
+* TevReg0
+    * The First output channel (`A0`)
+* TevReg1
+    * The Second output channel (`A1`)
+* TevReg2
+    * The Third output channel (`A2`)
 ### Alpha Clamp
 Clamps the output to a value between 0 and 255
