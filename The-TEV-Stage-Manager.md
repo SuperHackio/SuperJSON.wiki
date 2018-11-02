@@ -85,6 +85,28 @@ The Colour Operator (`ColourOP` in SuperJSON) has plenty of options to choose fr
 * Comp_RGB8_EQ
     * Compare the **RED, GREEN & BLUE** channels in Colour In A & Colour In B _individually_ to see if A = B
 > _Note: If you choose one of the compare options, the ColourBias & ColourScale have to be a certain value, SuperJSON will take care of this for you automatically_
+### Colour Bias
+The ColourBias option is a small multiplier of sorts. It doesn't have a large effect, as the values are -0.5 | 0.0 | +0.5.<br>Most of the time, just using zero will work.
+* AddHalf
+    * Multiplies the colour achieved from `1 - C x A + C x B` by +0.5
+* SubHalf
+    * Divides the colour achieved from from `1 - C x A + C x B` in half
+* Zero
+    * Don't change anything
+### Colour Scale
+This value will multiply the entire result before moving on to the next TEV Stage
+* Scale_1
+    * Multiply the result by 1.0 (Change nothing)
+* Scale_2
+    * Multiply the result by 2.0 (Double result)
+* Scale_4
+    * Multiply the result by 4.0 (Quadruple result)
+* Divide_2
+    * Divide the result by 0.5 (Cut result in half)
+### Colour Register ID
+-----------------
+### Colour Clamp
+-----------------
 ## Alpha Settings
 ### Alpha Inputs
 There are four Alpha Inputs simply labeled with Letters: A | B | C | D<br>SuperJSON calls these: Alpha In A | Alpha In B | Alpha In C | Alpha In D<br>These four Inputs have the same options available to use.
@@ -125,3 +147,25 @@ The Alpha Operator (`AlphaOP` in SuperJSON) has only a couple of options to choo
 * Comp_A8_EQ
     * Compare the **ALPHA** channels in Alpha In A & Alpha In B to see if A = B
 > _Note: If you choose one of the compare options, the AlphaBias & AlphaScale have to be a certain value, SuperJSON will take care of this for you automatically_
+### Alpha Bias
+The AlphaBias option is a small multiplier of sorts. It doesn't have a large effect, as the values are -0.5 | 0.0 | +0.5.<br>Most of the time, just using zero will work.
+* AddHalf
+    * Multiplies the colour achieved from `1 - C x A + C x B` by +0.5
+* SubHalf
+    * Divides the colour achieved from from `1 - C x A + C x B` in half
+* Zero
+    * Don't change anything
+### Alpha Scale
+This value will multiply the entire result before moving on to the next TEV Stage
+* Scale_1
+    * Multiply the result by 1.0 (Change nothing)
+* Scale_2
+    * Multiply the result by 2.0 (Double result)
+* Scale_4
+    * Multiply the result by 4.0 (Quadruple result)
+* Divide_2
+    * Divide the result by 0.5 (Cut result in half)
+### Alpha Register ID
+-----------------
+### Alpha Clamp
+-----------------
