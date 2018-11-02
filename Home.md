@@ -16,11 +16,11 @@ When you open SuperJSON only the OPEN button is clickable. When you click it, yo
 > _Note: SuperBMD also dumps the texture settings which can also be edited by SuperJSON. If the TextureHeader.json is present, SuperJSON will automatically load it for you_
 
 # Table of Contents
-1. [The Main Menu](../The-Main-Menu)
-2. [The Export Menu](../The-Export-Menu)
-3. [The Texture Settings Menu](../The-Texture-Settings-Menu)
-4. [The TEV Stage Manager](../The-TEV-Stage-Manager)
-5. [The Indirect Settings Menu](../The-Indirect-Settings-Menu)
+1. [The Main Menu](./The-Main-Menu)
+2. [The Export Menu](./The-Export-Menu)
+3. [The Texture Settings Menu](./The-Texture-Settings-Menu)
+4. [The TEV Stage Manager](./The-TEV-Stage-Manager)
+5. [The Indirect Settings Menu](./The-Indirect-Settings-Menu)
 
 # Wiki Formatting
 Every page has a "**Features List**" which acts as a table of contents for quick jumping around the page.
