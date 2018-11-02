@@ -38,7 +38,7 @@ Clicking this button will prompt you to choose a location and filename to save t
 >_Note: When saving, 2 files are written at the same time, you'll get a warning for overwriting the first file, but not the second, so be careful!_
 
 ## Export
-Clicking this button will prompt you to save your Material.json (See [Saving](#save)). After saving, it will scan for missing textures and take you to the Export Menu.
+Clicking this button will prompt you to save your Material.json (See [Saving](#save)). After saving, it will scan for missing textures and take you to the [Export Menu](./The-Export-Menu).
 >_Note: You won't be able to export if there are missing textures!_
 
 
@@ -117,7 +117,7 @@ A material can have up to 8 textures. Textures are visually shown in SuperJSON a
 When you hover your mouse over an image, it will say either "Right click to delete" or "Click to add". if it doesn't say anything, then there are no actions you can do to that slot. Adding a texture is done by clicking the slot that says "Click to add"
 > _Note: There will only be one texture slot that ways "Click to add" unless you are already using all 8 texture slots_
 
-After clicking the empty texture slot, you'll be brought to the [Texture Settings] Menu via the [Texture Header Selection Panel].
+After clicking the empty texture slot, you'll be brought to the [Texture Settings Menu](./The-Texture-Settings-Menu) via the [Texture Header Selection Panel].
 
 ## Removing Textures
 Removing textures is as easy as right clicking a texture slot. If more then one texture slot use the same texture, the texture settings will not be removed.
@@ -127,7 +127,7 @@ Removing textures is as easy as right clicking a texture slot. If more then one 
 # Other Menus
 There are a few other menus accessed through the Main Menu
 ## TEV Stages
-TEV Stages are what gives the material it's looks. A new one is made for every new texture in the material, and is edited in the [TEV Stage Manager]
+TEV Stages are what gives the material it's looks. A new one is made for every new texture in the material, and is edited in the [TEV Stage Manager](./The-TEV-Stage-Manager)
 ## Indirect Stages
 Indirect Stages are significantly more advanced than TEV Stages and are not required for basic materials. These are edited in the [Indirect Settings]
 
