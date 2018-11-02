@@ -106,7 +106,7 @@ This value will multiply the entire result before moving on to the next TEV Stag
 ### Colour Register ID
 -----------------
 ### Colour Clamp
------------------
+Clamps the output to a value between 0 and 255
 ## Alpha Settings
 ### Alpha Inputs
 There are four Alpha Inputs simply labeled with Letters: A | B | C | D<br>SuperJSON calls these: Alpha In A | Alpha In B | Alpha In C | Alpha In D<br>These four Inputs have the same options available to use.
@@ -168,4 +168,4 @@ This value will multiply the entire result before moving on to the next TEV Stag
 ### Alpha Register ID
 -----------------
 ### Alpha Clamp
------------------
+Clamps the output to a value between 0 and 255
