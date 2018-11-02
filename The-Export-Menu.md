@@ -65,7 +65,7 @@ A normal is a vector in 3D-space that is perpendicular to two other vectors (det
 > * _This only affects Rigged Models_
 ## Up Axis
 Two options are available: [Z axis up] & [Y Axis up].
-> _**A word from Yoshi:** "Rotates the model so that Y is up instead of Z." [~SuperBMD ReadMe]_
+> _**A word from Yoshi:** "Rotates the model so that Y is up instead of Z." [~SuperBMD ReadMe](https://github.com/RenolY2/SuperBMD/blob/master/README.md#full-usage)_
 > * _The default option in SuperJSON is [Z axis up]_
 ## BDL Export
 This option is in the Top right corner of the Export Menu and allows you to export a BDL (Binary Display List) instead of a BMD (Binary Model Data).
