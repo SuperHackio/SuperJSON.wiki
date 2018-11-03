@@ -1,6 +1,6 @@
 This is the main control center of SuperJSON.
 
-![The Main Window with a material file loaded. It appears to be from Gusty Garden Galaxy](https://cdn.discordapp.com/attachments/417462094082867200/505913348316069889/unknown.png)
+![The Main Window with a material file loaded. It appears to be from Gusty Garden Galaxy](https://cdn.discordapp.com/attachments/417462094082867200/508097735673774091/unknown.png)
 
 ## Features List
 1. [File Management](#file-management)
@@ -130,6 +130,8 @@ There are a few other menus accessed through the Main Menu
 TEV Stages are what gives the material it's looks. A new one is made for every new texture in the material, and is edited in the [TEV Stage Manager](./The-TEV-Stage-Manager)
 ## Indirect Stages
 Indirect Stages are significantly more advanced than TEV Stages and are not required for basic materials. These are edited in the [Indirect Settings]
+## Swap Tables
+Swap Tables can switch colour values around to alter an images colour for effects like greyscaling an image. These are edited in the [Swap Table Manager](./The-Swap-Table-Manager)
 
 # The Progress Bar
 This progress bar is located on the bottom of the Main Menu. The colour changes depending on what is happening at the time.
