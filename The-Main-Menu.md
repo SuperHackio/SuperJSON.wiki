@@ -24,6 +24,7 @@ This is the main control center of SuperJSON.
 7. [Other Menus](#other-menus)
     * [TEV Stages](#tev-stages)
     * [Indirect Stages](#indirect-stages)
+    * [Swap Tables](#swap-tables)
 8. [The Progress Bar](#the-progress-bar)
 
 
