@@ -43,7 +43,7 @@ Next, press the open button just under the SuperBMD open button. This will get y
 There are some other options that you can apply to your model when Exporting
 ## Output
 You can specify where you'd like to save your model. To do this, click the open button just under the Input file open button.
-> _Note: Your filename is locked to be a .bmd or .bdl as specified by the [BDL Export] checkbox_
+> _Note: Your filename is locked to be a .bmd or .bdl as specified by the [BDL Export](#bdl-export) checkbox_
 ## Tri-Stripping
 A **triangle strip** is a series of connected triangles, sharing vertices, allowing for more efficient memory usage. [(More Info)](https://en.wikipedia.org/wiki/Triangle_strip)
 
@@ -69,7 +69,7 @@ Two options are available: [Z axis up] & [Y Axis up].
 > * _The default option in SuperJSON is [Z axis up]_
 ## BDL Export
 This option is in the Top right corner of the Export Menu and allows you to export a BDL (Binary Display List) instead of a BMD (Binary Model Data).
-> _Note: BDL Export is **Disabled automatically** if you do not have the correct SuperBMD Version (1.4.0.0+)_
+> _Note: BDL Export is **Disabled automatically** if you do not have the correct SuperBMD [Version 1.4.0.0+](https://github.com/RenolY2/SuperBMD/releases)_
 
 
 # Exporting
