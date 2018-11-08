@@ -2,7 +2,7 @@
 [SuperJSON](https://github.com/SuperHackio/SuperJSON) is a material editor for [SuperBMD](https://github.com/RenolY2/SuperBMD) Material/TextureHeader files (.json)
 
 ### Requirements for practical usage:
-* SuperBMD (Version 1.4.0.0 or higher)
+* SuperBMD ([Version 1.4.0.0](https://github.com/RenolY2/SuperBMD/releases) or higher)
 * 3D model you made
 * BMD/BDL of the model you want to get materials from
 * Windows (Or something to run the .EXE)
